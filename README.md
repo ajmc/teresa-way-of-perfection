@@ -1,5 +1,7 @@
 # St. Teresa of Ávila, The Way of Perfection (Stanbrook translation, 1911)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24762085.svg)](https://doi.org/10.5281/zenodo.24762085)
+
 St. Teresa of Ávila's *The Way of Perfection* (1566), written for her nuns, on prayer and the virtues, in the translation by the Benedictines of Stanbrook.
 
 Prepared by Andrew McAlorum ([ORCID 0009-0001-0877-2043](https://orcid.org/0009-0001-0877-2043)) for [Way of Saints](https://wayofsaints.com).
@@ -64,7 +66,7 @@ Spelling, capitals and punctuation are the book's.
 
 ## How to cite
 
-Use "Cite this repository" on GitHub, or the DOI on the release's Zenodo page. Please cite the original book as
+Use "Cite this repository" on GitHub, or the DOI [10.5281/zenodo.24762085](https://doi.org/10.5281/zenodo.24762085), which always leads to the latest version (this first release, v0.1, is [10.5281/zenodo.24762086](https://doi.org/10.5281/zenodo.24762086)). Please cite the original book as
 well, as given under Source.
 
 ## Corrections
